@@ -78,3 +78,9 @@ The program is open to specialists and professionals in the data science sector 
 ```
 Research Credits Program offers small grants to students conducting research projects outside of formal classes. If you have a research idea that could benefit from a few hundred dollars in support, they invite you to apply through email (earlier by submitting the form). While the program isn’t widely advertised, it provides an opportunity to fund innovative projects. Recipients are kindly asked to acknowledge Together AI in their work.
 ```
+
+[Templar - Community Grants](https://www.tplr.ai/grants)
+
+```
+Up to $20,000 in Templar Compute credits (H100 and A100 rentals or serverless endpoints, billed by the minute) plus early access to Templar's distributed training systems. Open to independent researchers, academics and small teams whose LLM training or inference project isn't already funded. Proposals are reviewed on a rolling basis until January 15, 2027, and results are shared openly.
+```
