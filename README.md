@@ -64,17 +64,44 @@ Qualifying researchers up to $5,000 in cloud credits to develop and showcase the
 The program is open to specialists and professionals in the data science sector performing research or other projects centered on innovative uses of GPU processing and which will glean practical results in the field of data science.
 ```
 
-[Nebius research credits program](https://nebius.com/nebius-research-credits-program#form)
+[Nebius Research Credits](https://nebius.com/nebius-research-grants)
 
 ```
-- Academic or scientific focus with clear objectives.
-- Submit your proposal during the two-week application window (opens monthly).
-- Up to 6 winners are selected and notified via email.
-- Innovative use of GPUs for AI, machine learning, data analytics or HPC.
+Applications are open year-round. Complete proposals submitted by the last day of a month are reviewed during the next calendar month. The amount is set per proposal. For postgraduate and PhD students, postdocs, faculty, and researchers at academic or non-profit institutions.
 ```
 
 [together.ai Research Credits Program Request](https://www.together.ai/forms/research-credits-program-request)
 
 ```
 Research Credits Program offers small grants to students conducting research projects outside of formal classes. If you have a research idea that could benefit from a few hundred dollars in support, they invite you to apply through email (earlier by submitting the form). While the program isn’t widely advertised, it provides an opportunity to fund innovative projects. Recipients are kindly asked to acknowledge Together AI in their work.
+```
+
+[Modal for Builders](https://modal.com/builders)
+
+```
+Compute credits for anyone with a specific AI project to build on Modal. Most projects fall within $1,000 to $5,000. No affiliation needed.
+```
+
+[Snorkel AI Open Benchmarks Grants](https://benchmarks.snorkel.ai/)
+
+```
+Compute, expert data and engineering support for teams and independent researchers who build open benchmarks. Rolling acceptances.
+```
+
+[CloudRift AI Grant](https://www.cloudrift.ai/ai-grant)
+
+```
+$100 to $1,000 in GPU credits to train models, build tools or create tutorials. Reviewed every two weeks.
+```
+
+[EuroHPC AI Factories Playground](https://www.eurohpc-ju.europa.eu/ai-factories/ai-factories-access-modes/playground-access-ai-factories_en)
+
+```
+Free time on a European AI supercomputer for European startups and small companies, for one to three months. Access within two working days.
+```
+
+[Compute and funding for AI work in the Netherlands](https://eleven.founden.co/compute-and-funding)
+
+```
+An overview sorted by who may apply: one person, a small company or a university.
 ```
